@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.11.1](https://github.com/F3-Nation/f3-nation/compare/auth@2.11.0...auth@2.11.1) (2026-12-29)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 1.4.1
+
 ## [2.11.0](https://github.com/F3-Nation/f3-nation/compare/auth@2.10.3...auth@2.11.0) (2026-12-28)
 
 

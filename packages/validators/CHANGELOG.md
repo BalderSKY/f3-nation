@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.5](https://github.com/F3-Nation/f3-nation/compare/pkg-validators@0.7.4...pkg-validators@0.7.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **validators,map:** let a workout be edited when its stored address is too short ([#2473](https://github.com/F3-Nation/f3-nation/issues/2473)) ([7ddbea3](https://github.com/F3-Nation/f3-nation/commit/7ddbea352dc991d912a8caf54acd895b0e88bd56))
+
 ## [0.7.4](https://github.com/F3-Nation/f3-nation/compare/pkg-validators@0.7.3...pkg-validators@0.7.4) (2026-12-28)
 
 

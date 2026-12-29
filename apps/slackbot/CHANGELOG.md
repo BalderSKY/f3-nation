@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## [2.18.1](https://github.com/F3-Nation/f3-nation/compare/slackbot@2.18.0...slackbot@2.18.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **api,slackbot:** reject an unknown or unavailable event tag on an event instance ([#2488](https://github.com/F3-Nation/f3-nation/issues/2488)) ([6982317](https://github.com/F3-Nation/f3-nation/commit/6982317e0853e5bfe77f097e1d4c5c94cbde3fbf))
+* **deps:** update python dependencies (non-major) ([#2449](https://github.com/F3-Nation/f3-nation/issues/2449)) ([8b65bb7](https://github.com/F3-Nation/f3-nation/commit/8b65bb75d64666bd8408a09cabf91c61725bcb27))
+
 ## [2.18.0](https://github.com/F3-Nation/f3-nation/compare/slackbot@2.17.2...slackbot@2.18.0) (2026-12-28)
 
 

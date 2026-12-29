@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.15.3](https://github.com/F3-Nation/f3-nation/compare/admin@2.15.2...admin@2.15.3) (2026-12-29)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 1.4.1
+    * @acme/validators bumped to 0.7.5
+
 ## [2.15.2](https://github.com/F3-Nation/f3-nation/compare/admin@2.15.1...admin@2.15.2) (2026-12-28)
 
 
